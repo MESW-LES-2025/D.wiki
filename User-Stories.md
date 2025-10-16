@@ -39,7 +39,7 @@ This section outlines the key user stories that describe the main interactions a
 
 ---
 
-## ⚙️ System / Platform
+## ⚙️ System
 
 - As the system, I want to **notify users when goals or tasks are updated**, so that they stay **informed about changes**.  
 - As the system, I want to **automatically calculate points based on task difficulty**, so that scoring is **fair and consistent**.  
