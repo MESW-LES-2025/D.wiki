@@ -24,7 +24,7 @@ This section outlines the key user stories that describe the main interactions a
 
 ---
 
-## 🏅 Goal Achiever / Motivated User
+## 🏅 Goal Achiever User
 
 - As a goal achiever, I want to **collect points when I complete tasks**, so that I feel **recognized for my achievements**.  
 - As a goal achiever, I want to **redeem rewards using my points**, so that I can **gain tangible benefits for my efforts**.  
@@ -32,7 +32,7 @@ This section outlines the key user stories that describe the main interactions a
 
 ---
 
-## 😅 Unmotivated or Lazy Worker
+## 😅 Lazy Worker
 
 - As a lazy worker, I want to **receive incentives or challenges**, so that I am **encouraged to complete tasks faster**.  
 - As a lazy worker, I want to **see how my participation impacts the team**, so that I **feel more involved**.  
