@@ -1,5 +1,3 @@
-# User Stories
-
 This section outlines the key user stories that describe the main interactions and value within **TaskUp**. They are grouped by user type for clarity and simplicity.
 
 ---
