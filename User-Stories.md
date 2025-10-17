@@ -30,7 +30,7 @@ This section outlines the key user stories that describe the main interactions a
 
 ---
 
-## 😅 Lazy Worker
+## 😅 Lazy User
 
 - As a lazy worker, I want to **receive incentives or challenges**, so that I am **encouraged to complete tasks faster**.  
 - As a lazy worker, I want to **see how my participation impacts the team**, so that I **feel more involved**.  
