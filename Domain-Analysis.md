@@ -94,6 +94,7 @@ classDiagram
     %% Relationships
     Manager "1" -- "*" Task : assigns
     Manager "1" -- "*" Group : manages
+    Manager "1" -- "*" User : couldBe
     User "1" -- "*" Task : completes
     User "1" -- "*" Reward : redeems
     User "*" -- "1" Group : belongsTo
