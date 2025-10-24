@@ -1,56 +1,518 @@
-This section outlines the key user stories that describe the main interactions and value within **TaskUp**. They are grouped by user type for clarity and simplicity.
+Complete product backlog with traceability and prioritization.
 
 ---
 
-## 👨‍💼 Team Manager User Stories
+## 🔐 Epic 1: Authentication & Access
 
-TM-01 — As a team manager, I want to assign difficulty levels to tasks, so that the effort required is reflected and points can be balanced fairly.
+### <a name="us-01"></a>US-01: User Registration & Login
 
-TM-02 — As a team manager, I want to list all my team’s tasks in one place, so that I have centralized visibility on work progress.
+**Value**: Must-Have  
+**Estimation**: 5 (around 1 day)  
+**GitHub Issue**: [#](link)
 
-TM-03 — As a team manager, I want to track my team’s progress through statistics, illustrated through charts.
+#### User Story
+```
+As a new user
+I want to register and log into the system
+So that I can access my personalized workspace
+```
 
-TM-04 — As a team manager, I want to create and assign tasks to specific team members, so that everyone has clear responsibilities.
+#### Traceability
+- **Acceptance Tests**: [AT-#](./Acceptance-Test-Cases#)
+- **UI Mockups**: [UI-#](./UI-Mockups#)
+- **Domain**: [User Role](./Vision-and-Domain-Analysis#actors--roles)
 
-TM-05 — As a team manager, I want to set goals or milestones for the team, so that we have shared objectives to achieve.
+#### Technical Notes
+- JWT authentication
+- bcrypt password hashing
+- Email verification for new registrations
 
---------------------------------
+---
 
+### <a name="us-02"></a>US-02: Role Assignment
 
-## 👤 Regular User Stories
+**Value**: Must-Have  
+**Estimation**: 3 (around 4h)  
+**GitHub Issue**: [#](link)
 
-RU-01 — As a user, I want to see my total points for the current month, so that I stay focused on my progress.
+#### User Story
+```
+As a system administrator
+I want to assign roles (Team Manager or Team Member) to users
+So that access and permissions are properly controlled
+```
 
-RU-02 — As a user, I want to view all the tasks I need to complete, so that I have clear visibility on my work.
+#### Traceability
+- **Acceptance Tests**: [AT-#](./Acceptance-Test-Cases#)
+- **UI Mockups**: [UI-#](./UI-Mockups#)
+- **Domain**: [Manager Role](./Vision-and-Domain-Analysis#actors--roles)
 
-RU-03 — As a user, I want to know the difficulty of all tasks, so that I can manage my work easily.
+#### Technical Notes
+- Role-based access control (RBAC)
+- Roles: Admin, Team Manager, Team Member
 
-RU-04 — As a user, I want to mark tasks as completed, so that I can contribute to my team’s total performance.
+---
 
-RU-05 — As a user, I want to see how my points compare to others, so that I feel motivated by healthy competition.
+## ✅ Epic 2: Task Management
 
-RU-06 — As a user, I want to receive feedback or rewards when completing tasks, so that I feel recognized and encouraged.
+### <a name="us-03"></a>US-03: Create Task with Difficulty
 
---------------------------------
+**Value**: Must-Have  
+**Estimation**: 5 (around 1 day)  
+**GitHub Issue**: [#](link)
 
+#### User Story
+```
+As a team manager
+I want to create tasks with assigned difficulty levels
+So that effort is properly reflected and points are fairly distributed
+```
 
-## 🏅 Goal Achiever User Stories
+#### Traceability
+- **Acceptance Tests**: [AT-#](./Acceptance-Test-Cases#)
+- **UI Mockups**: [UI-#](./UI-Mockups#)
+- **Domain**: [Task Entity](./Vision-and-Domain-Analysis#key-entities--concepts)
 
-GA-01 — As a goal achiever, I want to collect points when I complete tasks, so that I feel recognized for my achievements.
+#### Technical Notes
+- Difficulty levels: Easy (1x), Medium (2x), Hard (3x)
+- Points calculated based on difficulty multiplier
 
-GA-02 — As a goal achiever, I want to redeem rewards using my points, so that I can gain tangible benefits for my efforts.
+---
 
-GA-03 — As a goal achiever, I want to see progress toward team goals, so that I can contribute strategically.
+### <a name="us-04"></a>US-04: View My Tasks
 
---------------------------------
+**Value**: Must-Have  
+**Estimation**: 3 (around 4h)  
+**GitHub Issue**: [#](link)
 
+#### User Story
+```
+As a team member
+I want to see all my assigned tasks with their difficulty and due dates
+So that I can prioritize my work effectively
+```
 
-## ⚙️ System Stories
+#### Traceability
+- **Acceptance Tests**: [AT-#](./Acceptance-Test-Cases#)
+- **UI Mockups**: [UI-#](./UI-Mockups#)
+- **Domain**: [Task Entity](./Vision-and-Domain-Analysis#key-entities--concepts)
 
-SYS-01 — As the system, I want to notify users when goals or tasks are updated, so that they stay informed about changes.
+---
 
-SYS-02 — As the system, I want to automatically calculate points based on task difficulty, so that scoring is fair and consistent.
+### <a name="us-05"></a>US-05: Update Task Status
 
-SYS-03 — As the system, I want to display real-time leaderboards, so that users see immediate feedback on their progress.
+**Value**: Must-Have  
+**Estimation**: 3 (around 4h)  
+**GitHub Issue**: [#](link)
 
-SYS-04 — As the system, I want to send periodic summaries to managers, so that they can monitor performance easily. 
+#### User Story
+```
+As a team member
+I want to change my task status from "To Do" → "In Progress" → "Completed"
+So that my team knows what I'm working on and when I finish
+```
+
+#### Traceability
+- **Acceptance Tests**: [AT-#](./Acceptance-Test-Cases#)
+- **UI Mockups**: [UI-#](./UI-Mockups#)
+- **Domain**: [Behaviors](./Vision-and-Domain-Analysis#behaviors)
+
+#### Technical Notes
+- Status workflow: To Do → In Progress → Completed
+- Triggers point calculation on "Completed" status
+
+---
+
+### <a name="us-06"></a>US-06: Edit Task
+
+**Value**: Should-Have  
+**Estimation**: 3 (around 4h)  
+**GitHub Issue**: [#](link)
+
+#### User Story
+```
+As a team manager
+I want to edit task details including reassigning or changing difficulty
+So that I can adapt to changing requirements
+```
+
+#### Traceability
+- **Acceptance Tests**: [AT-#](./Acceptance-Test-Cases#)
+- **UI Mockups**: [UI-#](./UI-Mockups#)
+- **Domain**: [Task Entity](./Vision-and-Domain-Analysis#key-entities--concepts)
+
+#### Technical Notes
+- Audit trail for task changes
+- Notification sent to assignee on changes
+
+---
+
+### <a name="us-07"></a>US-07: Delete Task
+
+**Value**: Should-Have  
+**Estimation**: 2 (around 1h)  
+**GitHub Issue**: [#](link)
+
+#### User Story
+```
+As a team manager
+I want to delete tasks that are no longer relevant
+So that the task list stays clean and organized
+```
+
+#### Traceability
+- **Acceptance Tests**: [AT-#](./Acceptance-Test-Cases#)
+- **UI Mockups**: [UI-#](./UI-Mockups#)
+- **Domain**: [Task Entity](./Vision-and-Domain-Analysis#key-entities--concepts)
+
+#### Technical Notes
+- Soft delete recommended (archive instead of permanent deletion)
+- Confirmation dialog before deletion
+
+---
+
+### <a name="us-08"></a>US-08: View All Team Tasks
+
+**Value**: Must-Have  
+**Estimation**: 5 (around 1 day)  
+**GitHub Issue**: [#](link)
+
+#### User Story
+```
+As a team manager
+I want to see all tasks across my team in one centralized view
+So that I can monitor workload and progress
+```
+
+#### Traceability
+- **Acceptance Tests**: [AT-#](./Acceptance-Test-Cases#)
+- **UI Mockups**: [UI-#](./UI-Mockups#)
+- **Domain**: [Manager Role](./Vision-and-Domain-Analysis#actors--roles)
+
+#### Technical Notes
+- Filter and sort capabilities (by status, assignee, due date, difficulty)
+- Real-time updates
+
+---
+
+## 📊 Epic 3: Points & Progress
+
+### <a name="us-09"></a>US-09: View My Monthly Points
+
+**Value**: Must-Have  
+**Estimation**: 2 (around 1h)  
+**GitHub Issue**: [#](link)
+
+#### User Story
+```
+As a team member
+I want to see my total points for the current month
+So that I can track my productivity and stay motivated
+```
+
+#### Traceability
+- **Acceptance Tests**: [AT-#](./Acceptance-Test-Cases#)
+- **UI Mockups**: [UI-#](./UI-Mockups#)
+- **Domain**: [Points/Score Entity](./Vision-and-Domain-Analysis#key-entities--concepts)
+
+---
+
+### <a name="us-10"></a>US-10: Automatic Point Calculation
+
+**Value**: Must-Have  
+**Estimation**: 3 (around 4h)  
+**GitHub Issue**: [#](link)
+
+#### User Story
+```
+As a team member
+I want points awarded automatically when I complete tasks
+So that my score is always accurate and up-to-date
+```
+
+#### Traceability
+- **Acceptance Tests**: [AT-#](./Acceptance-Test-Cases#)
+- **UI Mockups**: [UI-#](./UI-Mockups#)
+- **Domain**: [Business Rules](./Vision-and-Domain-Analysis#business-rules)
+
+#### Technical Notes
+- Triggered on task status change to "Completed"
+- Formula: base_points × difficulty_multiplier
+- Atomic transactions to prevent inconsistencies
+
+#### Dependencies
+- Depends on US-05
+
+---
+
+### <a name="us-11"></a>US-11: View Point History
+
+**Value**: Should-Have  
+**Estimation**: 3 (around 4h)  
+**GitHub Issue**: [#](link)
+
+#### User Story
+```
+As a team member
+I want to see my point history across all months
+So that I can track my long-term performance trends
+```
+
+#### Traceability
+- **Acceptance Tests**: [AT-#](./Acceptance-Test-Cases#)
+- **UI Mockups**: [UI-#](./UI-Mockups#)
+- **Domain**: [Points/Score Entity](./Vision-and-Domain-Analysis#key-entities--concepts)
+
+#### Technical Notes
+- Chart visualization showing points over time
+- Ability to filter by date range
+
+---
+
+## 👥 Epic 4: Team Performance
+
+### <a name="us-12"></a>US-12: View Team Statistics
+
+**Value**: Should-Have  
+**Estimation**: 8 (around 3 days)  
+**GitHub Issue**: [#](link)
+
+#### User Story
+```
+As a team manager
+I want to see team performance metrics visualized through charts
+So that I can identify trends and make data-driven decisions
+```
+
+#### Traceability
+- **Acceptance Tests**: [AT-#](./Acceptance-Test-Cases#)
+- **UI Mockups**: [UI-#](./UI-Mockups#)
+- **Domain**: [Analytics Dashboard](./Vision-and-Domain-Analysis#product)
+
+#### Technical Notes
+- Charts: completion rates, points by member, task status distribution
+- Date range filtering
+- Export functionality (PDF/CSV)
+
+#### Dependencies
+- Depends on US-08, US-10
+
+---
+
+### <a name="us-13"></a>US-13: Leaderboard
+
+**Value**: Should-Have  
+**Estimation**: 5 (around 1 day)  
+**GitHub Issue**: [#](link)
+
+#### User Story
+```
+As a team member
+I want to see how my points compare to teammates
+So that I feel motivated by friendly competition
+```
+
+#### Traceability
+- **Acceptance Tests**: [AT-#](./Acceptance-Test-Cases#)
+- **UI Mockups**: [UI-#](./UI-Mockups#)
+- **Domain**: [Leaderboards Feature](./Vision-and-Domain-Analysis#product)
+
+#### Technical Notes
+- Real-time updates via WebSocket
+- Filter by current month or all-time
+- User's position highlighted
+
+---
+
+### <a name="us-14"></a>US-14: Periodic Performance Summary
+
+**Value**: Could-Have  
+**Estimation**: 5 (around 1 day)  
+**GitHub Issue**: [#](link)
+
+#### User Story
+```
+As a team manager
+I want to receive weekly email summaries of team performance
+So that I stay informed without checking the dashboard daily
+```
+
+#### Traceability
+- **Acceptance Tests**: [AT-#](./Acceptance-Test-Cases#)
+- **UI Mockups**: [UI-#](./UI-Mockups#)
+- **Domain**: [Analytics Dashboard](./Vision-and-Domain-Analysis#product)
+
+#### Technical Notes
+- Cron job for scheduled email generation
+- Summary includes: tasks completed, points earned, top performers
+- Customizable frequency (daily, weekly, monthly)
+
+---
+
+## 🎮 Epic 5: Gamification
+
+### <a name="us-15"></a>US-15: Task Completion Feedback
+
+**Value**: Should-Have  
+**Estimation**: 3 (around 4h)  
+**GitHub Issue**: [#](link)
+
+#### User Story
+```
+As a team member
+I want to receive immediate positive feedback when I complete tasks
+So that I feel recognized and encouraged
+```
+
+#### Traceability
+- **Acceptance Tests**: [AT-#](./Acceptance-Test-Cases#)
+- **UI Mockups**: [UI-#](./UI-Mockups#)
+- **Domain**: [Behaviors](./Vision-and-Domain-Analysis#behaviors)
+
+#### Technical Notes
+- Visual celebration (confetti animation)
+- Toast notification with points earned
+- Optional sound effects
+
+---
+
+### <a name="us-16"></a>US-16: Achievements & Badges
+
+**Value**: Could-Have  
+**Estimation**: 8 (around 3 days)  
+**GitHub Issue**: [#](link)
+
+#### User Story
+```
+As a team member
+I want to earn badges for milestones (e.g., "Completed 50 tasks")
+So that I have long-term goals to work toward
+```
+
+#### Traceability
+- **Acceptance Tests**: [AT-#](./Acceptance-Test-Cases#)
+- **UI Mockups**: [UI-#](./UI-Mockups#)
+- **Domain**: [Achievement Entity](./Vision-and-Domain-Analysis#key-entities--concepts)
+
+#### Technical Notes
+- Badge criteria: task completion milestones, streak achievements
+- Badge gallery in user profile
+- Notification on badge unlock
+
+---
+
+### <a name="us-17"></a>US-17: Redeem Rewards
+
+**Value**: Should-Have  
+**Estimation**: 8 (around 3 days)  
+**GitHub Issue**: [#](link)
+
+#### User Story
+```
+As a team member
+I want to redeem accumulated points for rewards
+So that I gain tangible benefits for my efforts
+```
+
+#### Traceability
+- **Acceptance Tests**: [AT-#](./Acceptance-Test-Cases#)
+- **UI Mockups**: [UI-#](./UI-Mockups#)
+- **Domain**: [Reward Entity](./Vision-and-Domain-Analysis#key-entities--concepts)
+
+#### Technical Notes
+- Rewards catalog with point costs
+- Stock management for limited rewards
+- Transaction logging for audit trail
+- Redemption history
+
+---
+
+## 🎯 Epic 6: Goals & Milestones
+
+### <a name="us-18"></a>US-18: Create Team Goals
+
+**Value**: Should-Have  
+**Estimation**: 5 (around 1 day)  
+**GitHub Issue**: [#](link)
+
+#### User Story
+```
+As a team manager
+I want to set time-bound, point-based goals for my team
+So that we have shared objectives to achieve together
+```
+
+#### Traceability
+- **Acceptance Tests**: [AT-#](./Acceptance-Test-Cases#)
+- **UI Mockups**: [UI-#](./UI-Mockups#)
+- **Domain**: [Business Rules](./Vision-and-Domain-Analysis#business-rules)
+
+#### Technical Notes
+- Goal attributes: title, target points, deadline
+- Multiple active goals supported
+- Goal visibility to all team members
+
+---
+
+### <a name="us-19"></a>US-19: Track Goal Progress
+
+**Value**: Should-Have  
+**Estimation**: 5 (around 1 day)  
+**GitHub Issue**: [#](link)
+
+#### User Story
+```
+As a team member
+I want to see real-time progress toward team goals
+So that I know how to contribute strategically
+```
+
+#### Traceability
+- **Acceptance Tests**: [AT-#](./Acceptance-Test-Cases#)
+- **UI Mockups**: [UI-#](./UI-Mockups#)
+- **Domain**: [Group/Team Entity](./Vision-and-Domain-Analysis#key-entities--concepts)
+
+#### Technical Notes
+- Progress bar with percentage
+- Individual contribution highlighted
+- Time remaining indicator
+
+#### Dependencies
+- Depends on US-18
+
+---
+
+### <a name="us-20"></a>US-20: Goal Achievement Notification
+
+**Value**: Should-Have  
+**Estimation**: 2 (around 1h)  
+**GitHub Issue**: [#](link)
+
+#### User Story
+```
+As a team member
+I want to be notified when team goals are achieved
+So that I can celebrate success with my team
+```
+
+#### Traceability
+- **Acceptance Tests**: [AT-#](./Acceptance-Test-Cases#)
+- **UI Mockups**: [UI-#](./UI-Mockups#)
+- **Domain**: [System Role](./Vision-and-Domain-Analysis#actors--roles)
+
+#### Technical Notes
+- In-app notification to all team members
+- Optional email notification
+- Celebration animation on dashboard
+
+#### Dependencies
+- Depends on US-18, US-19
+
+---
+
+## 🔄 Related Documentation
+- [Vision & Domain Analysis](./Vision-and-Domain-Analysis)
+- [Acceptance Test Cases](./Acceptance-Test-Cases)
+- [UI Mockups](./UI-Mockups)
+- [Technology Stack](./Technology-Stack)
+- [GitHub Project Board](https://github.com/orgs/MESW-LES-2025/projects/4/views/1) ← Live project status
