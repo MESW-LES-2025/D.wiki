@@ -6,7 +6,7 @@ This section outlines the key user stories that describe the main interactions a
 
 - As a team manager, I want to **assign difficulty levels to tasks**, so that the **effort required is reflected** and points can be balanced fairly.  
 - As a team manager, I want to **list all my team’s tasks in one place**, so that I have **centralized visibility** on work progress.  
-- As a team manager, I want to **track my team’s progress**, so that I can **motivate and support** them.  
+- As a team manager, I want to **track my team’s progress** through statistics, illustrated through **charts**.  
 - As a team manager, I want to **create and assign tasks to specific team members**, so that everyone has **clear responsibilities**.  
 - As a team manager, I want to **set goals or milestones for the team**, so that we have **shared objectives to achieve**.  
 
