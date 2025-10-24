@@ -1,8 +1,4 @@
-=========================
-
-TEAM MANAGER
-
-=========================
+## 👨‍💼 Team Manager
 
 Scenario: Manager assigns difficulty levels to tasks
 Given a manager is creating or editing a task
