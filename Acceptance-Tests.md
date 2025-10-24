@@ -28,11 +28,7 @@ When they create a goal with start and end dates
 Then the goal should be visible to all team members
 And progress should update automatically
 
-=========================
-
-REGULAR USER
-
-=========================
+## 👤 Regular User
 
 Scenario: User sees total points for current month
 Given a user is logged in
@@ -60,11 +56,7 @@ When the completion is processed
 Then they should see a confirmation message with points earned
 And receive any eligible rewards or badges
 
-=========================
-
-GOAL ACHIEVER USER
-
-=========================
+## 🏅 Goal Achiever User
 
 Scenario: Goal achiever collects points
 Given a goal achiever completes a task
@@ -81,11 +73,7 @@ Given the team has an active goal
 When the goal achiever opens the goal page
 Then they should see the progress bar and their personal contribution
 
-=========================
-
-LAZY USER
-
-=========================
+## 😅 Lazy User
 
 Scenario: Lazy user receives incentive or challenge
 Given a user has not completed tasks recently
@@ -97,11 +85,7 @@ Given a user belongs to a team with visible performance data
 When they open the team dashboard
 Then they should see how their participation affects team performance
 
-=========================
-
-SYSTEM BEHAVIOR
-
-=========================
+## ⚙️ System
 
 Scenario: System notifies users of updates
 Given a manager updates a task or goal
