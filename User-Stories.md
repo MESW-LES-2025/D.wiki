@@ -8,7 +8,7 @@ Complete product backlog with traceability and prioritization.
 
 **Value**: Must-Have  
 **Estimation**: 5 (around 1 day)  
-**GitHub Issue**: [#](link)
+**GitHub Issue**: [User Registration & Login](https://github.com/MESW-LES-2025/D/issues/1)
 
 #### User Story
 ```
@@ -33,7 +33,7 @@ So that I can access my personalized workspace
 
 **Value**: Must-Have  
 **Estimation**: 3 (around 4h)  
-**GitHub Issue**: [#](link)
+**GitHub Issue**: [Role Assignment](https://github.com/MESW-LES-2025/D/issues/2)
 
 #### User Story
 ```
@@ -59,7 +59,7 @@ So that access and permissions are properly controlled
 
 **Value**: Must-Have  
 **Estimation**: 5 (around 1 day)  
-**GitHub Issue**: [#](link)
+**GitHub Issue**: [Create Task with Difficulty](https://github.com/MESW-LES-2025/D/issues/3)
 
 #### User Story
 ```
@@ -83,7 +83,7 @@ So that effort is properly reflected and points are fairly distributed
 
 **Value**: Must-Have  
 **Estimation**: 3 (around 4h)  
-**GitHub Issue**: [#](link)
+**GitHub Issue**: [View My Tasks](https://github.com/MESW-LES-2025/D/issues/4)
 
 #### User Story
 ```
@@ -103,7 +103,7 @@ So that I can prioritize my work effectively
 
 **Value**: Must-Have  
 **Estimation**: 3 (around 4h)  
-**GitHub Issue**: [#](link)
+**GitHub Issue**: [Update Task Status](https://github.com/MESW-LES-2025/D/issues/5)
 
 #### User Story
 ```
@@ -127,7 +127,7 @@ So that my team knows what I'm working on and when I finish
 
 **Value**: Should-Have  
 **Estimation**: 3 (around 4h)  
-**GitHub Issue**: [#](link)
+**GitHub Issue**: [Edit Task](https://github.com/MESW-LES-2025/D/issues/6)
 
 #### User Story
 ```
@@ -151,7 +151,7 @@ So that I can adapt to changing requirements
 
 **Value**: Should-Have  
 **Estimation**: 2 (around 1h)  
-**GitHub Issue**: [#](link)
+**GitHub Issue**: [Delete Task](https://github.com/MESW-LES-2025/D/issues/7)
 
 #### User Story
 ```
@@ -175,7 +175,7 @@ So that the task list stays clean and organized
 
 **Value**: Must-Have  
 **Estimation**: 5 (around 1 day)  
-**GitHub Issue**: [#](link)
+**GitHub Issue**: [View All Team Tasks](https://github.com/MESW-LES-2025/D/issues/8)
 
 #### User Story
 ```
@@ -201,7 +201,7 @@ So that I can monitor workload and progress
 
 **Value**: Must-Have  
 **Estimation**: 2 (around 1h)  
-**GitHub Issue**: [#](link)
+**GitHub Issue**: [View My Monthly Points](https://github.com/MESW-LES-2025/D/issues/9)
 
 #### User Story
 ```
@@ -221,7 +221,7 @@ So that I can track my productivity and stay motivated
 
 **Value**: Must-Have  
 **Estimation**: 3 (around 4h)  
-**GitHub Issue**: [#](link)
+**GitHub Issue**: [Automatic Point Calculation](https://github.com/MESW-LES-2025/D/issues/10)
 
 #### User Story
 ```
@@ -249,7 +249,7 @@ So that my score is always accurate and up-to-date
 
 **Value**: Should-Have  
 **Estimation**: 3 (around 4h)  
-**GitHub Issue**: [#](link)
+**GitHub Issue**: [View Point History](https://github.com/MESW-LES-2025/D/issues/11)
 
 #### User Story
 ```
@@ -275,7 +275,7 @@ So that I can track my long-term performance trends
 
 **Value**: Should-Have  
 **Estimation**: 8 (around 3 days)  
-**GitHub Issue**: [#](link)
+**GitHub Issue**: [View Team Statistics](https://github.com/MESW-LES-2025/D/issues/12)
 
 #### User Story
 ```
@@ -303,7 +303,7 @@ So that I can identify trends and make data-driven decisions
 
 **Value**: Should-Have  
 **Estimation**: 5 (around 1 day)  
-**GitHub Issue**: [#](link)
+**GitHub Issue**: [Leaderboard](https://github.com/MESW-LES-2025/D/issues/13)
 
 #### User Story
 ```
@@ -328,7 +328,7 @@ So that I feel motivated by friendly competition
 
 **Value**: Could-Have  
 **Estimation**: 5 (around 1 day)  
-**GitHub Issue**: [#](link)
+**GitHub Issue**: [Periodic Performance Summary](https://github.com/MESW-LES-2025/D/issues/14)
 
 #### User Story
 ```
@@ -355,7 +355,7 @@ So that I stay informed without checking the dashboard daily
 
 **Value**: Should-Have  
 **Estimation**: 3 (around 4h)  
-**GitHub Issue**: [#](link)
+**GitHub Issue**: [Task Completion Feedback](https://github.com/MESW-LES-2025/D/issues/15)
 
 #### User Story
 ```
@@ -380,7 +380,7 @@ So that I feel recognized and encouraged
 
 **Value**: Could-Have  
 **Estimation**: 8 (around 3 days)  
-**GitHub Issue**: [#](link)
+**GitHub Issue**: [Achievements & Badges](https://github.com/MESW-LES-2025/D/issues/16)
 
 #### User Story
 ```
@@ -405,7 +405,7 @@ So that I have long-term goals to work toward
 
 **Value**: Should-Have  
 **Estimation**: 8 (around 3 days)  
-**GitHub Issue**: [#](link)
+**GitHub Issue**: [Redeem Rewards](https://github.com/MESW-LES-2025/D/issues/17)
 
 #### User Story
 ```
@@ -433,7 +433,7 @@ So that I can gain tangible benefits for my efforts
 
 **Value**: Should-Have  
 **Estimation**: 5 (around 1 day)  
-**GitHub Issue**: [#](link)
+**GitHub Issue**: [Create Team Goals](https://github.com/MESW-LES-2025/D/issues/18)
 
 #### User Story
 ```
@@ -458,7 +458,7 @@ So that we have shared objectives to achieve together
 
 **Value**: Should-Have  
 **Estimation**: 5 (around 1 day)  
-**GitHub Issue**: [#](link)
+**GitHub Issue**: [Track Goal Progress](https://github.com/MESW-LES-2025/D/issues/19)
 
 #### User Story
 ```
@@ -486,7 +486,7 @@ So that I know how to contribute strategically
 
 **Value**: Should-Have  
 **Estimation**: 2 (around 1h)  
-**GitHub Issue**: [#](link)
+**GitHub Issue**: [Goal Achievement Notification](https://github.com/MESW-LES-2025/D/issues/20)
 
 #### User Story
 ```
