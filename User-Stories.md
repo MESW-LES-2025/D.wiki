@@ -18,8 +18,8 @@ So that I can access my personalized workspace
 ```
 
 #### Traceability
-- **Acceptance Tests**: [AT-01](./Acceptance-Tests#at-01)
-- **UI Mockups**: [UI-#](./UI-Mockups#)
+- **Acceptance Tests**: [AT-01](./Acceptance-Test-Cases#at-01)
+- **UI Mockups**: [UI-01](./UI-Mockups#ui-01), [UI-02](./UI-Mockups#ui-02)
 - **Domain**: [User Role](./Vision-and-Domain-Analysis#actors--roles)
 
 #### Technical Notes
@@ -44,7 +44,7 @@ So that access and permissions are properly controlled
 
 #### Traceability
 - **Acceptance Tests**: [AT-02](./Acceptance-Test-Cases#at-02)
-- **UI Mockups**: [UI-#](./UI-Mockups#)
+- **UI Mockups**: [UI-11](./UI-Mockups#ui-11)
 - **Domain**: [Manager Role](./Vision-and-Domain-Analysis#actors--roles)
 
 #### Technical Notes
@@ -70,7 +70,7 @@ So that effort is properly reflected and points are fairly distributed
 
 #### Traceability
 - **Acceptance Tests**: [AT-03](./Acceptance-Test-Cases#at-03)
-- **UI Mockups**: [UI-#](./UI-Mockups#)
+- **UI Mockups**: [UI-08](./UI-Mockups#ui-08)
 - **Domain**: [Task Entity](./Vision-and-Domain-Analysis#key-entities--concepts)
 
 #### Technical Notes
@@ -94,7 +94,7 @@ So that I can prioritize my work effectively
 
 #### Traceability
 - **Acceptance Tests**: [AT-04](./Acceptance-Test-Cases#at-04)
-- **UI Mockups**: [UI-#](./UI-Mockups#)
+- **UI Mockups**: [UI-07](./UI-Mockups#ui-07)
 - **Domain**: [Task Entity](./Vision-and-Domain-Analysis#key-entities--concepts)
 
 ---
@@ -114,7 +114,7 @@ So that my team knows what I'm working on and when I finish
 
 #### Traceability
 - **Acceptance Tests**: [AT-05](./Acceptance-Test-Cases#at-05)
-- **UI Mockups**: [UI-#](./UI-Mockups#)
+- **UI Mockups**: [UI-09](./UI-Mockups#ui-09)
 - **Domain**: [Behaviors](./Vision-and-Domain-Analysis#behaviors)
 
 #### Technical Notes
@@ -138,7 +138,7 @@ So that I can adapt to changing requirements
 
 #### Traceability
 - **Acceptance Tests**: [AT-06](./Acceptance-Test-Cases#at-06)
-- **UI Mockups**: [UI-#](./UI-Mockups#)
+- **UI Mockups**: [UI-09](./UI-Mockups#ui-09)
 - **Domain**: [Task Entity](./Vision-and-Domain-Analysis#key-entities--concepts)
 
 #### Technical Notes
@@ -162,7 +162,7 @@ So that the task list stays clean and organized
 
 #### Traceability
 - **Acceptance Tests**: [AT-07](./Acceptance-Test-Cases#at-07)
-- **UI Mockups**: [UI-#](./UI-Mockups#)
+- **UI Mockups**: [UI-09](./UI-Mockups#ui-09)
 - **Domain**: [Task Entity](./Vision-and-Domain-Analysis#key-entities--concepts)
 
 #### Technical Notes
@@ -186,7 +186,7 @@ So that I can monitor workload and progress
 
 #### Traceability
 - **Acceptance Tests**: [AT-08](./Acceptance-Test-Cases#at-08)
-- **UI Mockups**: [UI-#](./UI-Mockups#)
+- **UI Mockups**: [UI-07](./UI-Mockups#ui-07)
 - **Domain**: [Manager Role](./Vision-and-Domain-Analysis#actors--roles)
 
 #### Technical Notes
@@ -212,7 +212,7 @@ So that I can track my productivity and stay motivated
 
 #### Traceability
 - **Acceptance Tests**: [AT-09](./Acceptance-Test-Cases#at-09)
-- **UI Mockups**: [UI-#](./UI-Mockups#)
+- **UI Mockups**: [UI-03](./UI-Mockups#ui-03)
 - **Domain**: [Points/Score Entity](./Vision-and-Domain-Analysis#key-entities--concepts)
 
 ---
@@ -232,7 +232,7 @@ So that my score is always accurate and up-to-date
 
 #### Traceability
 - **Acceptance Tests**: [AT-10](./Acceptance-Test-Cases#at-10)
-- **UI Mockups**: [UI-#](./UI-Mockups#)
+- **UI Mockups**: [UI-03](./UI-Mockups#ui-03)
 - **Domain**: [Business Rules](./Vision-and-Domain-Analysis#business-rules)
 
 #### Technical Notes
@@ -260,7 +260,7 @@ So that I can track my long-term performance trends
 
 #### Traceability
 - **Acceptance Tests**: [AT-11](./Acceptance-Test-Cases#at-11)
-- **UI Mockups**: [UI-#](./UI-Mockups#)
+- **UI Mockups**: [UI-05](./UI-Mockups#ui-05)
 - **Domain**: [Points/Score Entity](./Vision-and-Domain-Analysis#key-entities--concepts)
 
 #### Technical Notes
@@ -286,7 +286,7 @@ So that I can identify trends and make data-driven decisions
 
 #### Traceability
 - **Acceptance Tests**: [AT-12](./Acceptance-Test-Cases#at-12)
-- **UI Mockups**: [UI-#](./UI-Mockups#)
+- **UI Mockups**: [UI-10](./UI-Mockups#ui-10)
 - **Domain**: [Analytics Dashboard](./Vision-and-Domain-Analysis#product)
 
 #### Technical Notes
@@ -314,7 +314,7 @@ So that I feel motivated by friendly competition
 
 #### Traceability
 - **Acceptance Tests**: [AT-13](./Acceptance-Test-Cases#at-13)
-- **UI Mockups**: [UI-#](./UI-Mockups#)
+- **UI Mockups**: [UI-10](./UI-Mockups#ui-10)
 - **Domain**: [Leaderboards Feature](./Vision-and-Domain-Analysis#product)
 
 #### Technical Notes
@@ -339,7 +339,7 @@ So that I stay informed without checking the dashboard daily
 
 #### Traceability
 - **Acceptance Tests**: [AT-14](./Acceptance-Test-Cases#at-14)
-- **UI Mockups**: [UI-#](./UI-Mockups#)
+- **UI Mockups**: N/A (Email)
 - **Domain**: [Analytics Dashboard](./Vision-and-Domain-Analysis#product)
 
 #### Technical Notes
@@ -366,7 +366,7 @@ So that I feel recognized and encouraged
 
 #### Traceability
 - **Acceptance Tests**: [AT-15](./Acceptance-Test-Cases#at-15)
-- **UI Mockups**: [UI-#](./UI-Mockups#)
+- **UI Mockups**: [UI-03](./UI-Mockups#ui-03)
 - **Domain**: [Behaviors](./Vision-and-Domain-Analysis#behaviors)
 
 #### Technical Notes
@@ -391,7 +391,7 @@ So that I have long-term goals to work toward
 
 #### Traceability
 - **Acceptance Tests**: [AT-16](./Acceptance-Test-Cases#at-16)
-- **UI Mockups**: [UI-#](./UI-Mockups#)
+- **UI Mockups**: [UI-05](./UI-Mockups#ui-05)
 - **Domain**: [Achievement Entity](./Vision-and-Domain-Analysis#key-entities--concepts)
 
 #### Technical Notes
@@ -411,12 +411,12 @@ So that I have long-term goals to work toward
 ```
 As a team member
 I want to redeem accumulated points for rewards
-So that I gain tangible benefits for my efforts
+So that I can gain tangible benefits for my efforts
 ```
 
 #### Traceability
 - **Acceptance Tests**: [AT-17](./Acceptance-Test-Cases#at-17)
-- **UI Mockups**: [UI-#](./UI-Mockups#)
+- **UI Mockups**: [UI-06](./UI-Mockups#ui-06)
 - **Domain**: [Reward Entity](./Vision-and-Domain-Analysis#key-entities--concepts)
 
 #### Technical Notes
@@ -444,7 +444,7 @@ So that we have shared objectives to achieve together
 
 #### Traceability
 - **Acceptance Tests**: [AT-18](./Acceptance-Test-Cases#at-18)
-- **UI Mockups**: [UI-#](./UI-Mockups#)
+- **UI Mockups**: [UI-03](./UI-Mockups#ui-03)
 - **Domain**: [Business Rules](./Vision-and-Domain-Analysis#business-rules)
 
 #### Technical Notes
@@ -469,7 +469,7 @@ So that I know how to contribute strategically
 
 #### Traceability
 - **Acceptance Tests**: [AT-19](./Acceptance-Test-Cases#at-19)
-- **UI Mockups**: [UI-#](./UI-Mockups#)
+- **UI Mockups**: [UI-03](./UI-Mockups#ui-03)
 - **Domain**: [Group/Team Entity](./Vision-and-Domain-Analysis#key-entities--concepts)
 
 #### Technical Notes
@@ -497,7 +497,7 @@ So that I can celebrate success with my team
 
 #### Traceability
 - **Acceptance Tests**: [AT-20](./Acceptance-Test-Cases#at-20)
-- **UI Mockups**: [UI-#](./UI-Mockups#)
+- **UI Mockups**: [UI-03](./UI-Mockups#ui-03)
 - **Domain**: [System Role](./Vision-and-Domain-Analysis#actors--roles)
 
 #### Technical Notes
