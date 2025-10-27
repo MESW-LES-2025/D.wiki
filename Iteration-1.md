@@ -1,5 +1,5 @@
 **Status**: 🔄 Ongoing  
-**Duration**: 24 Oct - 7 Nov, 2025
+**Duration**: 24 Oct - 7 Nov, 2025                       
 **Sprint Goal**: Establish project foundation, authentication system, and basic task management
 
 ---
