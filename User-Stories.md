@@ -53,6 +53,26 @@ So that access and permissions are properly controlled
 
 ---
 
+### <a name="us-21"></a>US-21: User Account Settings
+
+**Value**: Should-Have               
+**Estimation**: 5 (around 1 day)  
+**GitHub Issue**: [User Account Settings](https://github.com/MESW-LES-2025/D/issues/21)
+
+#### User Story
+```
+As a registered user
+I want to manage my account settings 
+So that I can update my profile, change my password, and control my account
+```
+
+#### Traceability
+- **Acceptance Tests**: [AT-21](./Acceptance-Test-Cases#at-21)
+- **UI Mockups**: [UI-05](./UI-Mockups#ui-05)
+- **Domain**: [User Role](./Vision-and-Domain-Analysis#actors--roles)
+
+---
+
 ## ✅ Epic 2: Task Management
 
 ### <a name="us-03"></a>US-03: Create Task with Difficulty
