@@ -57,7 +57,7 @@ So that access and permissions are properly controlled
 
 **Value**: Should-Have               
 **Estimation**: 5 (around 1 day)  
-**GitHub Issue**: [User Account Settings](https://github.com/MESW-LES-2025/D/issues/21)
+**GitHub Issue**: [User Account Settings](https://github.com/MESW-LES-2025/D/issues/25)
 
 #### User Story
 ```
