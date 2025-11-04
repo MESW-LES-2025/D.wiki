@@ -70,7 +70,7 @@ Scenario: User accesses features based on assigned role
 ### <a name="at-21"></a>AT-21: User Account Settings
 
 **Related User Story**: [US-21](./User-Stories#us-21)  
-**GitHub Issue**: [User Account Settings](https://github.com/MESW-LES-2025/D/issues/21)
+**GitHub Issue**: [User Account Settings](https://github.com/MESW-LES-2025/D/issues/25)
 
 #### Test Case
 ```gherkin
