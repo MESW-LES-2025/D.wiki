@@ -56,7 +56,7 @@ Navigation for accessing all available teams.
 
 ### <a name="ui-05"></a>UI-05: Profile
 
-**Related User Stories**: [US-11](./User-Stories#us-11)
+**Related User Stories**: [US-11](./User-Stories#us-11), [US-21](./User-Stories#us-21)
 
 #### Description
 User profile page displaying personal information, statistics, and earned achievements.
