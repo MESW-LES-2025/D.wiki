@@ -7,7 +7,7 @@ Test cases mapped to user stories with executable scenarios in Gherkin format.
 ### <a name="at-01"></a>AT-01: User Registration & Login
 
 **Related User Story**: [US-01](./User-Stories#us-01)  
-**GitHub Issue**: [#](link)
+**GitHub Issue**: [User Registration & Login](https://github.com/MESW-LES-2025/D/issues/1)
 
 #### Test Case
 ```gherkin
@@ -44,7 +44,7 @@ Scenario: Failed login with invalid credentials
 ### <a name="at-02"></a>AT-02: Role Assignment
 
 **Related User Story**: [US-02](./User-Stories#us-02)  
-**GitHub Issue**: [#](link)
+**GitHub Issue**: [Role Assignment](https://github.com/MESW-LES-2025/D/issues/2)
 
 #### Test Case
 ```gherkin
@@ -67,12 +67,108 @@ Scenario: User accesses features based on assigned role
 
 ---
 
+### <a name="at-21"></a>AT-21: User Account Settings
+
+**Related User Story**: [US-21](./User-Stories#us-21)  
+**GitHub Issue**: [User Account Settings](https://github.com/MESW-LES-2025/D/issues/21)
+
+#### Test Case
+```gherkin
+Scenario: Successful profile picture update
+  Given the user is logged in
+  And the user is on the account settings page
+  When the user clicks on the profile picture upload button
+  And the user selects a valid image file (PNG/JPG, < 5MB)
+  And the user clicks "Save"
+  Then the profile picture should be updated
+  And the new picture should be displayed across the application
+  And the user should see a success message "Profile picture updated successfully"
+
+Scenario: Failed profile picture update with invalid file
+  Given the user is logged in
+  And the user is on the account settings page
+  When the user clicks on the profile picture upload button
+  And the user selects an invalid file (e.g., PDF or > 5MB)
+  Then the user should see an error message "Invalid file format or size exceeds 5MB"
+  And the profile picture should not be updated
+
+Scenario: Successful name update
+  Given the user is logged in
+  And the user is on the account settings page
+  When the user enters a new name "John Doe"
+  And the user clicks "Save Changes"
+  Then the user's name should be updated
+  And the new name should be displayed in the user profile
+  And the user should see a success message "Name updated successfully"
+
+Scenario: Failed name update with empty field
+  Given the user is logged in
+  And the user is on the account settings page
+  When the user clears the name field
+  And the user clicks "Save Changes"
+  Then the user should see an error message "Name cannot be empty"
+  And the name should not be updated
+
+Scenario: Successful password change
+  Given the user is logged in with password "OldPass123!"
+  And the user is on the account settings page
+  When the user enters current password "OldPass123!"
+  And the user enters new password "NewPass456!"
+  And the user confirms new password "NewPass456!"
+  And the user clicks "Change Password"
+  Then the password should be updated
+  And the user should see a success message "Password changed successfully"
+  And the user should be able to login with the new password
+
+Scenario: Failed password change with incorrect current password
+  Given the user is logged in
+  And the user is on the account settings page
+  When the user enters current password "WrongPassword"
+  And the user enters new password "NewPass456!"
+  And the user confirms new password "NewPass456!"
+  And the user clicks "Change Password"
+  Then the user should see an error message "Current password is incorrect"
+  And the password should not be updated
+
+Scenario: Failed password change with mismatched passwords
+  Given the user is logged in
+  And the user is on the account settings page
+  When the user enters current password "OldPass123!"
+  And the user enters new password "NewPass456!"
+  And the user confirms new password "DifferentPass789!"
+  And the user clicks "Change Password"
+  Then the user should see an error message "Passwords do not match"
+  And the password should not be updated
+
+Scenario: Successful account deletion
+  Given the user is logged in with email "user@example.com"
+  And the user is on the account settings page
+  When the user clicks "Delete Account"
+  And the user sees a confirmation dialog "Are you sure you want to delete your account? This action cannot be undone."
+  And the user clicks "Confirm Delete"
+  Then the user's account should be permanently deleted
+  And all associated user data should be removed
+  And the user should be redirected to the homepage
+  And the user should see a message "Your account has been successfully deleted"
+
+Scenario: Cancelled account deletion
+  Given the user is logged in
+  And the user is on the account settings page
+  When the user clicks "Delete Account"
+  And the user sees a confirmation dialog
+  And the user clicks "Cancel"
+  Then the account should not be deleted
+  And the user should remain on the account settings page
+```
+
+---
+
 ## ✅ Epic 2: Task Management
 
 ### <a name="at-03"></a>AT-03: Create Task with Difficulty
 
 **Related User Story**: [US-03](./User-Stories#us-03)  
-**GitHub Issue**: [#](link)
+**GitHub Issue**: [Create Task with Difficulty](https://github.com/MESW-LES-2025/D/issues/3)
 
 #### Test Case
 ```gherkin
@@ -95,7 +191,7 @@ Scenario: Team manager creates task with difficulty level
 ### <a name="at-04"></a>AT-04: View My Tasks
 
 **Related User Story**: [US-04](./User-Stories#us-04)  
-**GitHub Issue**: [#](link)
+**GitHub Issue**: [View My Tasks](https://github.com/MESW-LES-2025/D/issues/4)
 
 #### Test Case
 ```gherkin
@@ -119,7 +215,7 @@ Scenario: Team member views tasks with no assignments
 ### <a name="at-05"></a>AT-05: Update Task Status
 
 **Related User Story**: [US-05](./User-Stories#us-05)  
-**GitHub Issue**: [#](link)
+**GitHub Issue**: [Update Task Status](https://github.com/MESW-LES-2025/D/issues/5)
 
 #### Test Case
 ```gherkin
@@ -145,7 +241,7 @@ Scenario: Team member completes a task
 ### <a name="at-06"></a>AT-06: Edit Task
 
 **Related User Story**: [US-06](./User-Stories#us-06)  
-**GitHub Issue**: [#](link)
+**GitHub Issue**: [Edit Task](https://github.com/MESW-LES-2025/D/issues/6)
 
 #### Test Case
 ```gherkin
@@ -165,7 +261,7 @@ Scenario: Team manager edits task details
 ### <a name="at-07"></a>AT-07: Delete Task
 
 **Related User Story**: [US-07](./User-Stories#us-07)  
-**GitHub Issue**: [#](link)
+**GitHub Issue**: [Delete Task](https://github.com/MESW-LES-2025/D/issues/7)
 
 #### Test Case
 ```gherkin
@@ -183,7 +279,7 @@ Scenario: Team manager deletes a task
 ### <a name="at-08"></a>AT-08: View All Team Tasks
 
 **Related User Story**: [US-08](./User-Stories#us-08)  
-**GitHub Issue**: [#](link)
+**GitHub Issue**: [View All Team Tasks](https://github.com/MESW-LES-2025/D/issues/8)
 
 #### Test Case
 ```gherkin
@@ -207,7 +303,7 @@ Scenario: Team manager filters tasks by status
 ### <a name="at-09"></a>AT-09: View My Monthly Points
 
 **Related User Story**: [US-09](./User-Stories#us-09)  
-**GitHub Issue**: [#](link)
+**GitHub Issue**: [View My Monthly Points](https://github.com/MESW-LES-2025/D/issues/9)
 
 #### Test Case
 ```gherkin
@@ -224,7 +320,7 @@ Scenario: Team member views current month points
 ### <a name="at-10"></a>AT-10: Automatic Point Calculation
 
 **Related User Story**: [US-10](./User-Stories#us-10)  
-**GitHub Issue**: [#](link)
+**GitHub Issue**: [Automatic Point Calculation](https://github.com/MESW-LES-2025/D/issues/10)
 
 #### Test Case
 ```gherkin
@@ -246,7 +342,7 @@ Scenario: Points calculated automatically for Hard task
 ### <a name="at-11"></a>AT-11: View Point History
 
 **Related User Story**: [US-11](./User-Stories#us-11)  
-**GitHub Issue**: [#](link)
+**GitHub Issue**: [View Point History](https://github.com/MESW-LES-2025/D/issues/11)
 
 #### Test Case
 ```gherkin
@@ -266,7 +362,7 @@ Scenario: Team member views point history across months
 ### <a name="at-12"></a>AT-12: View Team Statistics
 
 **Related User Story**: [US-12](./User-Stories#us-12)  
-**GitHub Issue**: [#](link)
+**GitHub Issue**: [View Team Statistics](https://github.com/MESW-LES-2025/D/issues/12)
 
 #### Test Case
 ```gherkin
@@ -284,7 +380,7 @@ Scenario: Team manager views team performance charts
 ### <a name="at-13"></a>AT-13: Leaderboard
 
 **Related User Story**: [US-13](./User-Stories#us-13)  
-**GitHub Issue**: [#](link)
+**GitHub Issue**: [Leaderboard](https://github.com/MESW-LES-2025/D/issues/13)
 
 #### Test Case
 ```gherkin
@@ -308,7 +404,7 @@ Scenario: Leaderboard updates in real-time
 ### <a name="at-14"></a>AT-14: Periodic Performance Summary
 
 **Related User Story**: [US-14](./User-Stories#us-14)  
-**GitHub Issue**: [#](link)
+**GitHub Issue**: [Periodic Performance Summary](https://github.com/MESW-LES-2025/D/issues/14)
 
 #### Test Case
 ```gherkin
@@ -329,7 +425,7 @@ Scenario: Team manager receives weekly summary email
 ### <a name="at-15"></a>AT-15: Task Completion Feedback
 
 **Related User Story**: [US-15](./User-Stories#us-15)  
-**GitHub Issue**: [#](link)
+**GitHub Issue**: [Task Completion Feedback](https://github.com/MESW-LES-2025/D/issues/15)
 
 #### Test Case
 ```gherkin
@@ -346,7 +442,7 @@ Scenario: User receives feedback on task completion
 ### <a name="at-16"></a>AT-16: Achievements & Badges
 
 **Related User Story**: [US-16](./User-Stories#us-16)  
-**GitHub Issue**: [#](link)
+**GitHub Issue**: [Achievements & Badges](https://github.com/MESW-LES-2025/D/issues/16)
 
 #### Test Case
 ```gherkin
@@ -369,7 +465,7 @@ Scenario: User views earned badges
 ### <a name="at-17"></a>AT-17: Redeem Rewards
 
 **Related User Story**: [US-17](./User-Stories#us-17)  
-**GitHub Issue**: [#](link)
+**GitHub Issue**: [Redeem Rewards](https://github.com/MESW-LES-2025/D/issues/17)
 
 #### Test Case
 ```gherkin
@@ -399,7 +495,7 @@ Scenario: User cannot redeem reward with insufficient points
 ### <a name="at-18"></a>AT-18: Create Team Goals
 
 **Related User Story**: [US-18](./User-Stories#us-18)  
-**GitHub Issue**: [#](link)
+**GitHub Issue**: [Create Team Goals](https://github.com/MESW-LES-2025/D/issues/18)
 
 #### Test Case
 ```gherkin
@@ -420,7 +516,7 @@ Scenario: Team manager creates a team goal
 ### <a name="at-19"></a>AT-19: Track Goal Progress
 
 **Related User Story**: [US-19](./User-Stories#us-19)  
-**GitHub Issue**: [#](link)
+**GitHub Issue**: [Track Goal Progress](https://github.com/MESW-LES-2025/D/issues/19)
 
 #### Test Case
 ```gherkin
@@ -444,7 +540,7 @@ Scenario: Goal progress updates in real-time
 ### <a name="at-20"></a>AT-20: Goal Achievement Notification
 
 **Related User Story**: [US-20](./User-Stories#us-20)  
-**GitHub Issue**: [#](link)
+**GitHub Issue**: [Goal Achievement Notification](https://github.com/MESW-LES-2025/D/issues/20)
 
 #### Test Case
 ```gherkin
