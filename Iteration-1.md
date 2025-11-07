@@ -1,4 +1,4 @@
-**Status**: 🔄 Ongoing  
+**Status**: Ended
 **Duration**: 24 Oct - 7 Nov, 2025                       
 **Sprint Goal**: Establish project foundation, authentication system, and basic task management
 
@@ -51,6 +51,40 @@ This iteration focuses on setting up the project infrastructure, implementing us
 ![Project Backlog - Iteration 1](https://github.com/MESW-LES-2025/D/blob/main/docs/images/Iteration%201%20-%20Start.png)
 
 > **Note**: Visit the [GitHub Project Board](https://github.com/orgs/MESW-LES-2025/projects/4/views/1) for real-time status updates.
+
+---
+
+## 🎯 User Stories Implemented
+
+| US-ID | Title | Value | Estimation | Related |
+|-------|-------|-------|------------|---------|
+| [US-01](./User-Stories#us-01) | User Registration & Login | Must-Have | 5 (around 1 day) | [AT-01](./Acceptance-Test-Cases#at-01), [UI-01](./UI-Mockups#ui-01), [UI-02](./UI-Mockups#ui-02) |
+| [US-21](./User-Stories#us-21) | User Account Settings | Should-Have | 5 (around 1 day) | [AT-21](./Acceptance-Test-Cases#at-21), [UI-05](./UI-Mockups#ui-05) |
+
+---
+
+## 📑 Sprint Retrospective
+
+### Features Implemented:
+- User Registration and Authorization
+- A side bar layout Dashboard
+- User Account Settings
+
+### What we did well:
+- Well set up environment on the repository, project correctly set up to start iteration;
+- Well divided tasks accord to duration of the iteration;
+- Well structured User Stories;
+- Well chosen User Stories to add to backlog according to their priority and need on the system.
+### What we will do differently:
+- Team management and coordination;
+- Better estimation of time needed for each User Story;
+
+### WorkFlow at the end of Iteration:
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/0796002b-bfb1-49eb-a3c0-d91c6d7eb6e8" />
+
+> **Note**: Visit the [GitHub Iteration Board](https://github.com/orgs/MESW-LES-2025/projects/4/views/4) for this iteration's full Backlog.
+
+In summary, not all features planned were implemented, with most planned still being in progress at the end of the iteration, but 2 additional features were implemented, dispite not having been planned for this iteration.
 
 ---
 
