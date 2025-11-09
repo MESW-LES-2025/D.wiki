@@ -65,26 +65,35 @@ This iteration focuses on setting up the project infrastructure, implementing us
 
 ## 📑 Sprint Retrospective
 
-### Features Implemented:
-- User Registration and Authorization
-- A side bar layout Dashboard
-- User Account Settings
-
 ### What we did well:
 - Well set up environment on the repository, project correctly set up to start iteration;
 - Well divided tasks accord to duration of the iteration;
 - Well structured User Stories;
 - Well chosen User Stories to add to backlog according to their priority and need on the system.
-### What we will do differently:
+### What didn't go well/should be changed:
 - Team management and coordination;
-- Better estimation of time needed for each User Story;
+- Learning curve with unfamiliar frameworks and libraries;
+- Difficulty implementing the agile methodology effectively;
+- Not accurate stimation of time needed for the development of each task/feature;
 
 ### WorkFlow at the end of Iteration:
-<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/0796002b-bfb1-49eb-a3c0-d91c6d7eb6e8" />
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/650603d7-aaf1-4242-b85e-301909a5090f" />
 
 > **Note**: Visit the [GitHub Iteration Board](https://github.com/orgs/MESW-LES-2025/projects/4/views/4) for this iteration's full Backlog.
 
-In summary, not all features planned were implemented, with most planned still being in progress at the end of the iteration, but 2 additional features were implemented, dispite not having been planned for this iteration.
+
+### Features Implemented:
+- User Registration
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/c9d2c61c-c296-4e5f-af5d-6c75ee094eeb" />
+
+- User Authorization
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/1744a0f9-4354-488f-974c-e79151792c19" />
+
+- User Account Settings
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/c930e9cf-1ebc-4db4-a4da-a1b060034ca9" />
+
+
+In summary, not all features planned were implemented, with most planned still being in progress, at the end of the iteration, but one additional feature was implemented, dispite not having been planned for this iteration.
 
 ---
 
