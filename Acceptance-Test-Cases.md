@@ -555,6 +555,64 @@ Scenario: Team receives notification when goal is achieved
 
 ---
 
+## 🏢 Epic 7: Organizations
+
+### <a name="at-02"></a>AT-22: Organization Creation
+
+**Related User Story**: [US-22](./User-Stories#us-22)  
+**GitHub Issue**: [Organization Creation](https://github.com/MESW-LES-2025/D/issues/27)
+
+#### Test Case
+```gherkin
+Scenario: Successful organization creation
+  Given the user is authenticated and logged in
+  And the user is on the organization creation page
+  When the user enters organization name "Tech Solutions Inc"
+  And the user enters description "A technology consulting company"
+  And the user uploads an organization avatar
+  And the user selects visibility "Public"
+  And the user clicks the "Create Organization" button
+  Then the organization should be created successfully
+  And the user should see a success message "Organization created successfully"
+  And the user should be assigned as the organization owner
+  And the user should be redirected to the organization dashboard
+  And the organization URL slug should be "tech-solutions-inc"
+
+Scenario: Failed organization creation with duplicate name
+  Given the user is authenticated and logged in
+  And an organization with name "Tech Solutions Inc" already exists
+  When the user is on the organization creation page
+  And the user enters organization name "Tech Solutions Inc"
+  And the user enters description "Another company"
+  And the user clicks the "Create Organization" button
+  Then the user should see an error message "Organization name already exists"
+  And no new organization should be created
+  And the user should remain on the organization creation page
+
+Scenario: Failed organization creation with invalid name
+  Given the user is authenticated and logged in
+  And the user is on the organization creation page
+  When the user enters organization name ""
+  And the user enters description "A company without a name"
+  And the user clicks the "Create Organization" button
+  Then the user should see an error message "Organization name is required"
+  And no new organization should be created
+  And the user should remain on the organization creation page
+
+Scenario: Organization creation with minimal required fields
+  Given the user is authenticated and logged in
+  And the user is on the organization creation page
+  When the user enters organization name "Minimal Org"
+  And the user clicks the "Create Organization" button
+  Then the organization should be created successfully
+  And the organization should have default visibility "Private"
+  And the organization should have no description
+  And the organization should have a default avatar
+  And the user should be assigned as the organization owner
+```
+
+---
+
 ## 🔄 Related Documentation
 - [User Stories](./User-Stories)
 - [UI Mockups](./UI-Mockups)
