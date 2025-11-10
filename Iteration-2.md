@@ -1,4 +1,4 @@
-**Status**: On-Going
+**Status**: On-Going             
 **Duration**: 7 Nov - 14 Nov, 2025                  
 **Sprint Goal**: Allow for basic task management and development of the base features already implemented
 
@@ -52,7 +52,7 @@ This iteration focuses on continuing to implement the basic features and evolve 
 
 ## 📊 Project Backlog
 
-![Project Backlog - Iteration 1](<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/e4e3ef1c-dcce-41df-b483-8d75f7af0d8b" />)
+![Project Backlog - Iteration 2](https://github.com/MESW-LES-2025/D/blob/main/docs/images/Iteration%202%20-%20Start.png)
 
 > **Note**: Visit the [GitHub Project Board](https://github.com/orgs/MESW-LES-2025/projects/4/views/1) for real-time status updates.
 
