@@ -530,6 +530,33 @@ So that I can celebrate success with my team
 
 ---
 
+## 🏢 Epic 7: Organizations
+
+### <a name="us-02"></a>US-22: Organization Creation
+
+**Value**: Must-Have  
+**Estimation**: 8 (around 1-2 days)  
+**GitHub Issue**: [Organization Creation](https://github.com/MESW-LES-2025/D/issues/27)
+
+#### User Story
+```
+As an authenticated user
+I want to create an organization
+So that I can manage multiple tasks and collaborate with other members
+```
+
+#### Traceability
+- **Acceptance Tests**: [AT-22](./Acceptance-Test-Cases#at-22)
+- **UI Mockups**: [UI-04](./UI-Mockups#ui-04), [UI-11](./UI-Mockups#ui-11)
+- **Domain**: [Manager Role](./Vision-and-Domain-Analysis#actors--roles)
+
+#### Technical Notes
+- Automatic owner role assignment to creator
+- Organization settings (name, logo, theme)
+- URL slug generation from organization name
+
+---
+
 ## 🔄 Related Documentation
 - [Vision & Domain Analysis](./Vision-and-Domain-Analysis)
 - [Acceptance Test Cases](./Acceptance-Test-Cases)
