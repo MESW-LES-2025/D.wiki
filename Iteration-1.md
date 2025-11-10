@@ -88,18 +88,16 @@ Completed story points: 10 / 21 (≈ 48%)
 
 ## ✅ Features Implemented
 
-This section summarizes what was implemented, what is partially done, and what remains — with clear notes, artifacts, and suggested next steps.
-
 Implemented (Done)
 - User Registration
 - User Account Settings
 
-Partially Implemented / In Progress
+Already worked on (In Progress)
 - Role Assignment (US-02)
 - Create Task with Difficulty (US-03)
 - View My Tasks (US-04)
 
-Screenshots / Visual Evidence
+### Screenshots
 #### User Registration
 ![User Registration](https://github.com/user-attachments/assets/c9d2c61c-c296-4e5f-af5d-6c75ee094eeb)
 #### User Authorization
