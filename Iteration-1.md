@@ -1,12 +1,12 @@
-**Status**: Ended
-**Duration**: 24 Oct - 7 Nov, 2025                       
+**Status**: Ended  
+**Duration**: 24 Oct - 7 Nov, 2025  
 **Sprint Goal**: Establish project foundation, authentication system, and basic task management
 
 ---
 
 ## 📋 Planned Work
 
-This iteration focuses on setting up the project infrastructure, implementing user authentication, role assignment, and creating the core task management functionality with team goals.
+This iteration focused on setting up the project infrastructure, implementing user authentication, role assignment, and creating the core task management functionality with team goals.
 
 ---
 
@@ -20,7 +20,7 @@ This iteration focuses on setting up the project infrastructure, implementing us
 | [US-04](./User-Stories#us-04) | View My Tasks | Must-Have | 3 (around 4h) | [AT-04](./Acceptance-Test-Cases#at-04), [UI-07](./UI-Mockups#ui-07) |
 | [US-18](./User-Stories#us-18) | Create Team Goals | Should-Have | 5 (around 1 day) | [AT-18](./Acceptance-Test-Cases#at-18), [UI-03](./UI-Mockups#ui-03) |
 
-**Total Story Points**: 21
+**Total Story Points (planned)**: 21
 
 ---
 
@@ -61,40 +61,51 @@ This iteration focuses on setting up the project infrastructure, implementing us
 | [US-01](./User-Stories#us-01) | User Registration & Login | Must-Have | 5 (around 1 day) | [AT-01](./Acceptance-Test-Cases#at-01), [UI-01](./UI-Mockups#ui-01), [UI-02](./UI-Mockups#ui-02) |
 | [US-21](./User-Stories#us-21) | User Account Settings | Should-Have | 5 (around 1 day) | [AT-21](./Acceptance-Test-Cases#at-21), [UI-05](./UI-Mockups#ui-05) |
 
+Completed story points: 10 / 21 (≈ 48%)
+
 ---
 
 ## 📑 Sprint Retrospective
 
-### What we did well:
-- Well set up environment on the repository, project correctly set up to start iteration;
-- Well divided tasks accord to duration of the iteration;
-- Well structured User Stories;
-- Well chosen User Stories to add to backlog according to their priority and need on the system.
-### What didn't go well/should be changed:
-- Team management and coordination;
-- Learning curve with unfamiliar frameworks and libraries;
-- Difficulty implementing the agile methodology effectively;
-- Not accurate stimation of time needed for the development of each task/feature;
+### What went well
+- Repository and environment were set up correctly and early.
+- Tasks were reasonably divided across the iteration duration.
+- User Stories were well structured and prioritized.
+- Chosen User Stories aligned with system priorities.
 
-### WorkFlow at the end of Iteration:
+### What didn't go well / should be improved
+- Team coordination and management can be improved — clearer ownership and daily syncs recommended.
+- Learning curve with unfamiliar frameworks/libraries impacted velocity.
+- Some estimations were optimistic; consider using historical velocity for next planning.
+- Agile ceremonies need more consistent enforcement (shorter planning, clearer acceptance criteria).
+
+### Workflow at the end of Iteration
 <img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/650603d7-aaf1-4242-b85e-301909a5090f" />
 
-> **Note**: Visit the [GitHub Iteration Board](https://github.com/orgs/MESW-LES-2025/projects/4/views/4) for this iteration's full Backlog.
+> **Note**: Visit the [GitHub Iteration Board](https://github.com/orgs/MESW-LES-2025/projects/4/views/4) for this iteration's full backlog.
 
+---
 
-### Features Implemented:
+## ✅ Features Implemented
+
+This section summarizes what was implemented, what is partially done, and what remains — with clear notes, artifacts, and suggested next steps.
+
+Implemented (Done)
 - User Registration
-<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/c9d2c61c-c296-4e5f-af5d-6c75ee094eeb" />
-
-- User Authorization
-<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/1744a0f9-4354-488f-974c-e79151792c19" />
-
 - User Account Settings
-<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/c930e9cf-1ebc-4db4-a4da-a1b060034ca9" />
 
+Partially Implemented / In Progress
+- Role Assignment (US-02)
+- Create Task with Difficulty (US-03)
+- View My Tasks (US-04)
 
-In summary, not all features planned were implemented, with most planned still being in progress, at the end of the iteration, but one additional feature was implemented, dispite not having been planned for this iteration.
-
+Screenshots / Visual Evidence
+#### User Registration
+![User Registration](https://github.com/user-attachments/assets/c9d2c61c-c296-4e5f-af5d-6c75ee094eeb)
+#### User Authorization
+![User Authorization](https://github.com/user-attachments/assets/1744a0f9-4354-488f-974c-e79151792c19)
+#### User Account Settings
+![Account Settings](https://github.com/user-attachments/assets/c930e9cf-1ebc-4db4-a4da-a1b060034ca9)
 ---
 
 ## 🔗 Related Documentation
