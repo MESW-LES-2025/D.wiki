@@ -79,6 +79,13 @@ Completed story points: 10 / 21 (≈ 48%)
 - Some estimations were optimistic; consider using historical velocity for next planning.
 - Agile ceremonies need more consistent enforcement (shorter planning, clearer acceptance criteria).
 
+### How we will improve
+- Establish clearer task ownership and accountability guidelines
+- Increase peer programming sessions to address knowledge gaps (during class)
+- Conduct more frequent individual progress check-ins
+- Improve communication for quicker problem-solving
+- Schedule mid-sprint reviews to adjust priorities as needed
+
 ### Workflow at the end of Iteration
 <img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/650603d7-aaf1-4242-b85e-301909a5090f" />
 
