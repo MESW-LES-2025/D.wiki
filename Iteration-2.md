@@ -90,7 +90,7 @@ Completed story points: 21 / 13 (≈ 161%)
 
 ### Workflow at the end of Iteration
 
-
+[FALTA IMAGEM]
 > **Note**: Visit the [GitHub Iteration Board](https://github.com/orgs/MESW-LES-2025/projects/4/views/1) for this iteration's full backlog.
 
 ---
@@ -111,12 +111,14 @@ Already worked on (In Progress)
 
 ### Screenshots
 #### Role Assignment
-
+[FALTA IMAGEM]
 #### View All Team Tasks
-
+[FALTA IMAGEM]
 #### Create Task with Difficulty
-
+[FALTA IMAGEM]
 #### Organization Creation
+[FALTA IMAGEM]
+
 ---
 
 ## 🔗 Related Documentation
