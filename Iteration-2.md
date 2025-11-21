@@ -90,7 +90,7 @@ Completed story points: 21 / 13 (≈ 161%)
 
 ### Workflow at the end of Iteration
 
-[FALTA IMAGEM]
+<img width="auto" height="auto" alt="board" src="https://github.com/user-attachments/assets/9be3ba43-9be6-4a39-97fe-4d9ce97670c3" />
 > **Note**: Visit the [GitHub Iteration Board](https://github.com/orgs/MESW-LES-2025/projects/4/views/1) for this iteration's full backlog.
 
 ---
@@ -111,13 +111,17 @@ Already worked on (In Progress)
 
 ### Screenshots
 #### Role Assignment
-[FALTA IMAGEM]
+<img width="auto" height="auto" alt="role" src="https://github.com/user-attachments/assets/ae99dc72-0cf4-4524-a820-a50373e81a88" />
+
 #### View All Team Tasks
-[FALTA IMAGEM]
+<img width="auto" height="auto" alt="tasks" src="https://github.com/user-attachments/assets/33559738-42fc-4473-a224-3c54f9bab026" />
+
 #### Create Task with Difficulty
-[FALTA IMAGEM]
+<img width="auto" height="auto" alt="create" src="https://github.com/user-attachments/assets/b16092a1-e2d9-4781-8549-8f28eb3dfaf2" />
+
 #### Organization Creation
-[FALTA IMAGEM]
+<img width="auto" height="auto" alt="org create" src="https://github.com/user-attachments/assets/44e123cd-c271-4a76-a66e-22822e2b62d4" />
+
 
 ---
 
