@@ -91,7 +91,8 @@ Completed story points: 21 / 13 (≈ 161%)
 ### Workflow at the end of Iteration
 
 <img width="auto" height="auto" alt="board" src="https://github.com/user-attachments/assets/9be3ba43-9be6-4a39-97fe-4d9ce97670c3" />
-> **Note**: Visit the [GitHub Iteration Board](https://github.com/orgs/MESW-LES-2025/projects/4/views/1) for this iteration's full backlog.
+
+> **Note**: Visit the [GitHub Project Board](https://github.com/orgs/MESW-LES-2025/projects/4/views/1) for this iteration's full backlog.
 
 ---
 
