@@ -212,6 +212,46 @@ Scenario: Team member views tasks with no assignments
 
 ---
 
+### <a name="at-23"></a>AT-23: View Task Details
+
+**Related User Story**: [US-23](./User-Stories#us-23)
+**GitHub Issue**: [View Task Details](https://github.com/MESW-LES-2025/D/issues/49)
+
+#### Test Case
+```gherkin
+Scenario: Opening the Task Details Sheet
+Given the user is on any board or task list
+And a task is visible
+When the user clicks a task card
+Then a Sheet should slide in from the right
+And it should display all task details
+
+Scenario: Viewing Core Information
+Given the Task Details Sheet is open
+When the user views the sheet
+Then they should see the task title, description, status, priority, and assignee
+And they should see creation and update timestamps
+
+Scenario: Updating Information
+Given the Task Details Sheet is open
+When the user edits any editable field (title, description, status, priority, assignee)
+Then the change should be saved
+And the board should update instantly
+
+Scenario: Viewing Activity
+Given the Task Details Sheet is open
+When the user navigates to the activity section
+Then they should see a chronological list of all task events
+
+Scenario: Closing the Sheet
+Given the Task Details Sheet is open
+When the user closes the sheet
+Then the sheet should disappear
+And the user should remain on the same board and scroll position
+```
+
+---
+
 ### <a name="at-05"></a>AT-05: Update Task Status
 
 **Related User Story**: [US-05](./User-Stories#us-05)  
