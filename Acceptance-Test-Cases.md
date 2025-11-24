@@ -214,7 +214,7 @@ Scenario: Team member views tasks with no assignments
 
 ### <a name="at-23"></a>AT-23: View Task Details
 
-**Related User Story**: [US-23](./User-Stories#us-23)
+**Related User Story**: [US-23](./User-Stories#us-23)   
 **GitHub Issue**: [View Task Details](https://github.com/MESW-LES-2025/D/issues/49)
 
 #### Test Case
