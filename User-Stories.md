@@ -119,6 +119,26 @@ So that I can prioritize my work effectively
 
 ---
 
+### <a name="us-23"></a>US-23: View Task Details
+
+**Value**: Must-Have  
+**Estimation**: 5 (around 1 day)  
+**GitHub Issue**: [View Task Details](https://github.com/MESW-LES-2025/D/issues/49)
+
+#### User Story
+```
+As a team member,
+I want to view a task’s details,
+So that I can quickly understand its status, assignee, priority, metadata, and activity without leaving the board.
+```
+
+#### Traceability
+- **Acceptance Tests**: [AT-23](./Acceptance-Test-Cases#at-23)
+- **UI Mockups**: [UI-09](./UI-Mockups#ui-09)
+- **Domain**: [Task Entity](./Vision-and-Domain-Analysis#key-entities--concepts)
+
+---
+
 ### <a name="us-05"></a>US-05: Update Task Status
 
 **Value**: Must-Have  
