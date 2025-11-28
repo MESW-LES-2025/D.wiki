@@ -1,4 +1,4 @@
-**Status**: On-Going             
+**Status**: Ended             
 **Duration**: 7 Nov - 14 Nov, 2025                  
 **Sprint Goal**: Allow for basic task management and development of the base features already implemented
 
