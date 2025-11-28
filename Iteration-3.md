@@ -11,45 +11,43 @@ This iteration focuses on completing the implementation of the main, basic featu
 ---
 
 ## 🎯 User Stories Planned
-_Needs Update_
 
 | US-ID | Title | Value | Estimation | Related |
 |-------|-------|-------|------------|---------|
-| [US-08](./User-Stories#us-08) | View All Team Tasks | Must-Have | 5 (around 1 day) | [AT-08](./Acceptance-Test-Cases#at-08), [UI-07](./UI-Mockups#ui-07) |
-| [US-09](./User-Stories#us-09) | View My Monthly Points | Must-Have | 2 (around 1h) | [AT-09](./Acceptance-Test-Cases#at-09), [UI-03](./UI-Mockups#ui-03) |
-| [US-10](./User-Stories#us-10) | Automatic Point Calculation | Must-Have | 3 (around 4h) | [AT-10](./Acceptance-Test-Cases#at-10), [UI-03](./UI-Mockups#ui-03) |
-| [US-05](./User-Stories#us-05) | Update Task Status | Should-Have | 3 (around 4h) | [AT-05](./Acceptance-Test-Cases#at-05), [UI-09](./UI-Mockups#ui-09) |
+| [US-06](./User-Stories#us-06) | Edit Task | Should-Have | 6 (around 4h) | [AT-06](./Acceptance-Test-Cases#at-06), [UI-09](./UI-Mockups#ui-09) |
+| [US-15](./User-Stories#us-15) | Task Completion Feedback | Should-Have | 3 (around 4h) | [AT-15](./Acceptance-Test-Cases#at-15), [UI-03](./UI-Mockups#ui-03) |
+| [US-07](./User-Stories#us-07) | Delete Task | Should-Have | 2 (around 1h) | [AT-07](./Acceptance-Test-Cases#at-07), [UI-09](./UI-Mockups#ui-09) |
 
-**Total Story Points**: 13
+**Total Story Points**: 11
 
 ---
 
 ## 🚀 Key Deliverables
-_Needs Update_
 
 ### Infrastructure
-- Enhanced task management components
-- Points calculation system integration
-- Monthly points tracking interface
+- Enhanced task editing components with validation
+- Task completion feedback system with notifications
+- Task deletion with confirmation and cascading updates
+- Real-time points recalculation engine
 
 ### Features
-- Team-wide task visibility and filtering
-- Personal monthly points dashboard
-- Automated point calculation based on task difficulty
-- Task status updates and workflow management
-- Real-time points display and progress tracking
+- Edit Task: In-line editing with permission-based access control
+- Task Completion Feedback: Multi-level feedback system (ratings, comments, completion notes)
+- Delete Task: Soft deletion with archive system and points reversal
+- Real-time Points Synchronization: Instant points updates across all interfaces
+- Completion Workflow: Status transitions with validation rules
 
 ### Database Updates
-- Tasks table enhancements for status tracking
-- User points history and monthly aggregation
-- Automated points calculation triggers
-- Task assignment and team visibility rules
+- Points recalculation on task edits/completion/deletion
+- Monthly points aggregation updates
+- Completion notification system
+- Deletion impact analysis on user points
 
 ### Technical Focus
-- Points calculation algorithm implementation
-- Monthly data aggregation queries
-- Team task filtering and access control
-- Status update workflows and validation
+- React Components with hooks for state management
+- Real-time Updates using WebSocket connections
+- Form Validation with Formik/Yup for task editing
+
 ---
 
 ## 📊 Workflow at the start of Iteration
