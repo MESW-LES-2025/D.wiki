@@ -11,6 +11,7 @@ This iteration focuses on completing the implementation of the main, basic featu
 ---
 
 ## 🎯 User Stories Planned
+_Needs Update_
 
 | US-ID | Title | Value | Estimation | Related |
 |-------|-------|-------|------------|---------|
@@ -24,6 +25,7 @@ This iteration focuses on completing the implementation of the main, basic featu
 ---
 
 ## 🚀 Key Deliverables
+_Needs Update_
 
 ### Infrastructure
 - Enhanced task management components
@@ -52,7 +54,7 @@ This iteration focuses on completing the implementation of the main, basic featu
 
 ## 📊 Workflow at the start of Iteration
 
-
+_place image_
 
 > **Note**: Visit the [GitHub Project Board](https://github.com/orgs/MESW-LES-2025/projects/4/views/1) for real-time status updates.
 
@@ -60,7 +62,7 @@ This iteration focuses on completing the implementation of the main, basic featu
 
 ### Workflow at the end of Iteration
 
-
+_place image_
 
 > **Note**: Visit the [GitHub Project Board](https://github.com/orgs/MESW-LES-2025/projects/4/views/1) for this iteration's full backlog.
 
