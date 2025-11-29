@@ -1,4 +1,4 @@
-**Status**: Ended             
+**Status**: On-Going             
 **Duration**: 21 Nov - 5 Dezembro, 2025                  
 **Sprint Goal**: Improve base features implemented
 
