@@ -64,7 +64,7 @@ This iteration focuses on completing the implementation of the main, basic featu
 
 ### Workflow at the end of Iteration
 
-_place image_
+<img width="auto" height="auto" alt="iteration 3 - end" src="https://github.com/user-attachments/assets/2df710f6-8fb1-4e92-a22f-f11954d645c7" />
 
 > **Note**: Visit the [GitHub Project Board](https://github.com/orgs/MESW-LES-2025/projects/4/views/1) for this iteration's full backlog.
 
@@ -118,23 +118,24 @@ Already worked on (In Review)
 
 ### Screenshots
 ### Edit Task
-_place image_
+
+<img width="auto" height="auto" alt="edit-task" src="https://github.com/user-attachments/assets/37ed7084-8523-4f63-bb9f-f2330912dc44" />
 
 ### Task Completion Feedback
-_place image_
+
+<img width="auto" height="auto" alt="task-feedback" src="https://github.com/user-attachments/assets/5af3ee24-9b78-441f-88ac-ee69966d35ae" />
 
 ### Create Team Goals
-_place image_
+
+<img width="auto" height="auto" alt="create-goals" src="https://github.com/user-attachments/assets/01d96b0e-d2ea-4a98-a78f-8c6277b0b1d1" />
 
 ### Update Task Status
-_place image_
+
+<img width="auto" height="auto" alt="update-status" src="https://github.com/user-attachments/assets/8272c878-6fdb-4d13-91f1-981b15af2e2b" />
 
 ### View Task Details
-_place image_
 
-### View My Task
-_place image_
-
+<img width="auto" height="auto" alt="view-task" src="https://github.com/user-attachments/assets/d46fa393-7290-43b7-9f76-60020405c1ef" />
 
 ---
 
