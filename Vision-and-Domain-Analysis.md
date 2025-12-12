@@ -34,7 +34,7 @@
         <li>Reach 100 000 registered users within 2 years.</li>
         <li>Increase user retention by demonstrating that engaged users are 3x more likely to complete tasks on time versus non-users.</li>
         <li>Achieve 90% user satisfaction with integration depth and reliability.</li>
-        <li>Capture significant user bases in each segment.</li>
+        <li>Capture significant user bases in each segment of our target groups.</li>
       </ul>
     </td>
   </tr>
