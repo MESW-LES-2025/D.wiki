@@ -31,10 +31,10 @@
     <td style="vertical-align: top; text-align: left;">
       <b><a href="#company-goals">Company Goals</a></b>
       <ul>
-        <li>Become the leading gamified productivity platform.</li>
-        <li>Enhance motivation through simple, fun task management.</li>
-        <li>Integrate with daily tools and workflows.</li>
-        <li>Support scalability across companies, families, and communities.</li>
+        <li>Reach 1,000,000 registered users within 2 years.</li>
+        <li>Increase user retention by demonstrating that engaged users are 3x more likely to complete tasks on time versus non-users.</li>
+        <li>Achieve 90% user satisfaction with integration depth and reliability.</li>
+        <li>Capture significant user bases in each segment.</li>
       </ul>
     </td>
   </tr>
