@@ -160,5 +160,5 @@ This document outlines the complete technology stack used in TaskUp, including f
 ## 🔄 Related Documentation
 - [Vision and Domain Analysis](./Vision-and-Domain-Analysis)
 - [User Stories](./User-Stories)
+- [UI Mockups](./UI-Mockups)
 - [Acceptance Test Cases](./Acceptance-Test-Cases)
-- [Project Setup](./Project-Setup)
