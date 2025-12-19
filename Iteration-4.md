@@ -128,27 +128,34 @@ Left in the Backlog
 ### Screenshots
 ### View Point History
 
-_place image_
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/1a91aebf-dbd0-4724-bc57-f9c13c3ee899" />
 
 ### View Team Statistics
 
-_place image_
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/7e76d7e9-615d-4896-9d86-5500acfcb822" />
 
 ### Track Goal Progress
 
-_place image_
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/2ef1301c-387a-4144-a316-5eeb8193fe70" />
 
 ### Redeem Rewards
 
-_place image_
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/26688b80-1d04-4bbc-904f-7c0917000e96" />
 
 ### Goal Achievement Notification
 
-_place image_
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/13c897d5-286e-4656-ade9-0211405cc806" />
 
 ### Achievements & Badges
 
-_place image_
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/841af766-148a-47e3-9dd2-36ae8aa56252" />
+
+---
+# 📈 Test Coverage
+
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/2d868120-c58b-4a0a-8343-429d1b96c32d" />
+
+[Link for the Test Coverage →](https://github.com/MESW-LES-2025/D/actions/runs/20375529456/artifacts/4926269788)
 
 ---
 
