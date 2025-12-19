@@ -113,7 +113,7 @@ Completed story points: 34 / 34 (≈ 100%)
 ---
 
 ## ✅ Features Implemented
-# NEEDS REVIEW
+
 Implemented (Done)
 - View Point History (US-11)
 - View Team Statistics (US-12)
