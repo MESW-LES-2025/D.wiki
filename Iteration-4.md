@@ -11,14 +11,17 @@ This iteration focuses on complettion of all features remaining from previous it
 ---
 
 ## 🎯 User Stories Planned
-# NEEDS REVIEW
+
 | US-ID | Title | Value | Estimation | Related |
 |-------|-------|-------|------------|---------|
-| [US-06](./User-Stories#us-06) | Edit Task | Should-Have | 6 (around 4h) | [AT-06](./Acceptance-Test-Cases#at-06), [UI-09](./UI-Mockups#ui-09) |
-| [US-15](./User-Stories#us-15) | Task Completion Feedback | Should-Have | 3 (around 4h) | [AT-15](./Acceptance-Test-Cases#at-15), [UI-03](./UI-Mockups#ui-03) |
-| [US-07](./User-Stories#us-07) | Delete Task | Should-Have | 2 (around 1h) | [AT-07](./Acceptance-Test-Cases#at-07), [UI-09](./UI-Mockups#ui-09) |
+| [US-11](./User-Stories#us-11) | View Point History | Should-Have | 3 (around 4h) | [AT-11](./Acceptance-Test-Cases#at-11), [UI-05](./UI-Mockups#ui-05) |
+| [US-12](./User-Stories#us-12) | View Team Statistics | Should-Have | 8 (around 3 days) | [AT-12](./Acceptance-Test-Cases#at-12), [UI-10](./UI-Mockups#ui-10) |
+| [US-19](./User-Stories#us-19) | Track Goal Progress | Should-Have | 5 (around 1 day) | [AT-19](./Acceptance-Test-Cases#at-19), [UI-03](./UI-Mockups#ui-03) |
+| [US-17](./User-Stories#us-17) | Redeem Rewards | Should-Have | 8 (around 3 days) | [AT-17](./Acceptance-Test-Cases#at-17), [UI-06](./UI-Mockups#ui-06) |
+| [US-20](./User-Stories#us-20) | Goal Achievement Notification | Should-Have | 2 (around 1h) | [AT-20](./Acceptance-Test-Cases#at-20), [UI-03](./UI-Mockups#ui-03) |
+| [US-16](./User-Stories#us-16) | Achievements & Badges | Should-Have | 8 (around 3 days) | [AT-16](./Acceptance-Test-Cases#at-16), [UI-05](./UI-Mockups#ui-05) |
 
-**Total Story Points**: 11
+**Total Story Points**: 34
 
 ---
 
@@ -81,14 +84,14 @@ _place image_
 # NEEDS REVIEW
 | US-ID | Title | Value | Estimation | Related |
 |-------|-------|-------|------------|---------|
-| [US-06](./User-Stories#us-06) | Edit Task | Should-Have | 3 (around 4h) | [AT-06](./Acceptance-Test-Cases#at-06), [UI-09](./UI-Mockups#ui-09) |
-| [US-15](./User-Stories#us-15) | Task Completion Feedback | Should-Have | 3 (around 4h) | [AT-15](./Acceptance-Test-Cases#at-15), [UI-03](./UI-Mockups#ui-03) |
-| [US-18](./User-Stories#us-18) | Create Team Goals | Should-Have | 5 (around 1 day) | [AT-18](./Acceptance-Test-Cases#at-18), [UI-03](./UI-Mockups#ui-03) |
-| [US-05](./User-Stories#us-05) | Update Task Status | Must-Have | 3 (around 4h) | [AT-05](./Acceptance-Test-Cases#at-05), [UI-09](./UI-Mockups#ui-09) |
-| [US-23](./User-Stories#us-23) | View Task Details | Must-Have | 5 (around 1 day) | [AT-23](./Acceptance-Test-Cases#at-23), [UI-09](./UI-Mockups#ui-09) |
-| [US-04](./User-Stories#us-04) | View My Task | Must-Have | 3 (around 4h) | [AT-04](./Acceptance-Test-Cases#at-04), [UI-07](./UI-Mockups#ui-07) |
+| [US-11](./User-Stories#us-11) | View Point History | Should-Have | 3 (around 4h) | [AT-11](./Acceptance-Test-Cases#at-11), [UI-05](./UI-Mockups#ui-05) |
+| [US-12](./User-Stories#us-12) | View Team Statistics | Should-Have | 8 (around 3 days) | [AT-12](./Acceptance-Test-Cases#at-12), [UI-10](./UI-Mockups#ui-10) |
+| [US-19](./User-Stories#us-19) | Track Goal Progress | Should-Have | 5 (around 1 day) | [AT-19](./Acceptance-Test-Cases#at-19), [UI-03](./UI-Mockups#ui-03) |
+| [US-17](./User-Stories#us-17) | Redeem Rewards | Should-Have | 8 (around 3 days) | [AT-17](./Acceptance-Test-Cases#at-17), [UI-06](./UI-Mockups#ui-06) |
+| [US-20](./User-Stories#us-20) | Goal Achievement Notification | Should-Have | 2 (around 1h) | [AT-20](./Acceptance-Test-Cases#at-20), [UI-03](./UI-Mockups#ui-03) |
+| [US-16](./User-Stories#us-16) | Achievements & Badges | Should-Have | 8 (around 3 days) | [AT-16](./Acceptance-Test-Cases#at-16), [UI-05](./UI-Mockups#ui-05) |
 
-Completed story points: 22 / 11 (≈ 181%)
+Completed story points: 34 / 34 (≈ 100%)
 
 ---
 
@@ -112,16 +115,15 @@ Completed story points: 22 / 11 (≈ 181%)
 ## ✅ Features Implemented
 # NEEDS REVIEW
 Implemented (Done)
-- _Edit Task (US-06)_ - EDITAR
-- View Point History
-- View Team Statistics
-- Track Goal Progress
-- Redeem Rewards
-- Goal Achievement Notification
-- Achievements & Badges
+- View Point History (US-11)
+- View Team Statistics (US-12)
+- Track Goal Progress (US-19)
+- Redeem Rewards (US-17)
+- Goal Achievement Notification (US-20)
+- Achievements & Badges (US-16)
 
 Left in the Backlog
-- Periodic Performanca Summary
+- Periodic Performance Summary (US-14)
 
 ### Screenshots
 ### View Point History
