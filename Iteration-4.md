@@ -64,7 +64,9 @@ This iteration focuses on complettion of all features remaining from previous it
 
 ## 📊 Workflow at the start of Iteration
 
-_place image_
+
+<img width="auto" height="auto" alt="iteration 4 - start" src="https://github.com/user-attachments/assets/4a19a4f3-f1fc-4764-9ac7-8b86eb79bf31" />
+
 
 > **Note**: Visit the [GitHub Project Board](https://github.com/orgs/MESW-LES-2025/projects/4/views/1) for real-time status updates.
 
@@ -74,7 +76,7 @@ _place image_
 
 ### Workflow at the end of Iteration
 
-_place image_
+<img width="auto" height="auto" alt="png" src="https://github.com/user-attachments/assets/5335c998-c543-4d41-aba6-a4f95b2fff0a" />
 
 > **Note**: Visit the [GitHub Project Board](https://github.com/orgs/MESW-LES-2025/projects/4/views/1) for this iteration's full backlog.
 
