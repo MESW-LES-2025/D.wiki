@@ -1,3 +1,10 @@
+# Work distribution
+Eduardo: 35
+Daniela: 25
+Diogo: 25
+Nimot: 10
+Gabriel: 5
+
 Welcome to project documentation. This wiki serves as your central source of truth for all project documentation, sprint deliverables, and traceability across the development lifecycle.
 
 ---
